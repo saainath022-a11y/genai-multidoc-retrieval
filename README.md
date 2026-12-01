@@ -43,7 +43,7 @@ urls = [
 ]
 
 papers = ["react.pdf", "toolformer.pdf", "rag.pdf"]
-print("Name:Sairam V \nRegNo:212225230237")
+
 
 # Download the papers
 for url, paper in zip(urls, papers):
